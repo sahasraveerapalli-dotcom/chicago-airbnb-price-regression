@@ -483,6 +483,5 @@ data.frame(term = terms,
            private_pct = round(100 * (exp(cp[terms, 1]) - 1), 1),
            private_p   = signif(cp[terms, 4], 2),
            row.names = NULL)
-.
 c(summary(m_entire)$adj.r.squared, summary(m_private)$adj.r.squared)
 c(nrow(m_entire$model), nrow(m_private$model))
